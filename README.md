@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Insha Khan - Information Technology and FinTech"/>
+</p>
 ## Hi there 👋
 # Insha Khan
 
