@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Insha Khan - Information Technology and FinTech"/>
+  <img
+    src="https://raw.githubusercontent.com/insha-khan2027/insha-khan2027/main/profile-banner.png"
+    width="100%"
+    alt="Insha Khan - Information Technology and FinTech"
+  />
 </p>
 ## Hi there 👋
 # Insha Khan
