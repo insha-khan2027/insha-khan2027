@@ -1,10 +1,22 @@
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/insha-khan2027/insha-khan2027/main/profile-banner.png"
-    width="100%"
-    alt="Insha Khan - Information Technology and FinTech"
-  />
+  <img src="https://raw.githubusercontent.com/insha-khan2027/insha-khan2027/main/profile-banner.png"
+       width="100%"
+       alt="Insha Khan - Information Technology and FinTech">
 </p>
+
+<h1 align="center">Insha Khan</h1>
+
+<h3 align="center">
+  Information Technology Undergraduate | Financial Technology (FinTech) | Creative Design
+</h3>
+
+<p align="center">
+  Welcome to my GitHub profile!
+</p>
+
+---
+
+## About Me
 ## Hi there 👋
 # Insha Khan
 
