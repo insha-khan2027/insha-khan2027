@@ -1,16 +1,90 @@
 ## Hi there 👋
+# Insha Khan
 
-<!--
-**insha-khan2027/insha-khan2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Information Technology Undergraduate | Financial Technology (FinTech) | Creative Design
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am an undergraduate student at **Asia Pacific University of Technology and Innovation (APU), Malaysia**, pursuing a **Bachelor of Science (Honours) in Information Technology**, with a specialization in **Financial Technology (FinTech)** through a dual-degree pathway with **De Montfort University (DMU), United Kingdom**.
+
+My academic interests lie at the intersection of information technology, financial innovation, and software development. I am passionate about exploring how emerging technologies can contribute to the development of efficient, secure, and innovative digital solutions.
+
+I am continuously developing my technical knowledge and practical abilities through programming, database management, computer networking, and technology-related academic projects. I value continuous learning, creativity, collaboration, and problem-solving.
+
+Beyond technology, I also have a strong interest in creative design and baking, which allow me to explore different forms of creativity and attention to detail.
+
+## Education
+
+**Asia Pacific University of Technology and Innovation (APU), Malaysia**
+
+Bachelor of Science (Honours) in Information Technology  
+Specialization: Financial Technology (FinTech)
+
+**Dual-Degree Partner:** De Montfort University (DMU), United Kingdom
+
+## Technical Skills
+
+- **Programming:** Python
+- **Database Management:** SQL, Relational Database Concepts
+- **Information Technology:** Computer Networking, System Software
+- **Core Competencies:** Logical Thinking, Problem-Solving, Analytical Thinking
+
+## Areas of Interest
+
+- Financial Technology (FinTech)
+- Artificial Intelligence (AI)
+- Software Development
+- Database Systems
+- Digital Financial Innovation
+- Emerging Technologies
+- Technology-Driven Financial Solutions
+
+## Current Learning Focus
+
+- Strengthening Python programming and problem-solving skills.
+- Practicing SQL queries and database management.
+- Developing knowledge of computer networking and system software.
+- Exploring applications of technology in the financial services industry.
+- Building practical experience through academic and personal projects.
+
+## Creative Skills & Interests
+
+**Creative Design**
+- Visual and Graphic Design
+- Digital Content Design
+- Creative Presentation Development
+- Event and Booth Design
+- Visual Communication
+
+**Baking**
+- Baking and creative food preparation.
+- Exploring recipes and presentation techniques.
+- Attention to detail and creativity in food presentation.
+
+## Projects & Practical Experience
+
+I aim to use this section to showcase my academic assignments, personal projects, and practical learning experiences.
+
+Areas of development include:
+
+- Python Programming Projects
+- SQL and Database Management Projects
+- Information Technology Assignments
+- FinTech-Related Projects
+- Creative and Digital Design Work
+
+## Professional Development
+
+I believe in continuous learning and actively seek opportunities to strengthen my knowledge through university activities, technology workshops, academic projects, and collaborative experiences.
+
+I am particularly interested in expanding my understanding of the evolving technology landscape and gaining practical exposure to the IT and FinTech industries.
+
+Connect With Me
+
+LinkedIn: [www.linkedin.com/in/insha-shueb-khan-b7906844a]
+
+GitHub: https://github.com/insha-khan2027
+
+Learning continuously, creating meaningfully, and exploring the possibilities of technology.
