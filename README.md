@@ -17,8 +17,7 @@
 ---
 
 ## About Me
-## Hi there 👋
-# Insha Khan
+
 
 ### Information Technology Undergraduate | Financial Technology (FinTech) | Creative Design
 
