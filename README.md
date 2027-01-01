@@ -4,11 +4,9 @@
        alt="Insha Khan - Information Technology and FinTech">
 </p>
 
-# 👋 Hi, I'm Insha Khan
+# 👋 Hi,Welcome to my GitHub profile! 🌐
 
 ### 💻 Information Technology Undergraduate | 💳 Financial Technology (FinTech) | 🎨 Creative Design
-
-Welcome to my GitHub profile! 🌐
 
 ---
 
